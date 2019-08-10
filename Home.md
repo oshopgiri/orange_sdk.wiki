@@ -2,3 +2,9 @@ Welcome to Orange SDK wiki, a ruby SDK to consume APIs for [Orange Products](htt
 
 The SDK currently supports the following services:
 * [SMS Mali - Business](https://developer.orange.com/apis/sms-ml)
+
+
+***
+
+* [Installation](https://github.com/oshopgiri/orange_sdk#installation)
+* [Configuration](https://github.com/oshopgiri/orange_sdk/wiki/Configuration)
