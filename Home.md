@@ -1,1 +1,4 @@
-Welcome to Orange SDK wiki. It is an SDK to consume the APIs for [Orange Products](https://developer.orange.com/products/) within ruby apps with ease.
+Welcome to Orange SDK wiki, a ruby SDK to consume APIs for [Orange Products](https://developer.orange.com/products/) with ease.
+
+The SDK currently supports the following services:
+* [SMS Mali - Business](https://developer.orange.com/apis/sms-ml)
