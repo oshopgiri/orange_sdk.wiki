@@ -9,3 +9,4 @@ The SDK currently supports the following services:
 
 * [Installation](https://github.com/oshopgiri/orange_sdk#installation)
 * [Configuration](https://github.com/oshopgiri/orange_sdk/wiki/Configuration)
+* [Usage](https://github.com/oshopgiri/orange_sdk/wiki/Usage)
